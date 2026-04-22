@@ -29,7 +29,7 @@ Supported platforms
 | Platform              | Status         |
 |-----------------------|----------------|
 | MacOS (Apple Silicon) | ✅ Supported   |
-| Windows               | 🟡 In Progress |
+| Windows               | ✅ Supported   |
 | Linux                 | 🟡 In Progress |
 | MacOS (Intel)         | 🔜 Not Sure    |
 
